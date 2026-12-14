@@ -1,6 +1,8 @@
 # RVCE in 3D
 
-[Explore the campus](https://rvce-3d-map.vercel.app) · [Run locally](#run-locally) · [Update the map](#update-the-map)
+**Live deployment** · [https://rvce-3d-map.vercel.app](https://rvce-3d-map.vercel.app)
+
+[Run locally](#run-locally) · [Update the map](#update-the-map)
 
 Explore R. V. College of Engineering in Bengaluru from above or at street level. Search for a department, preview a walk between buildings, or switch to a flat map to see how the campus fits together.
 
