@@ -1,0 +1,7 @@
+{
+  "name":"rvce-3d-map",
+  "private":true,
+  "scripts":{"build":"node build.mjs"},
+  "dependencies":{"three":"0.160.0"},
+  "devDependencies":{"esbuild":"0.28.2"}
+}
